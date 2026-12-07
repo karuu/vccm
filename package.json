@@ -1,0 +1,16 @@
+{
+  "name": "dentattain",
+  "version": "5.0.0",
+  "private": true,
+  "description": "DentAttain: predictive no-show analytics and clinic management for Ngiti Dental Clinic, Molino, Cavite.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test \"tests/*.test.js\"",
+    "hash": "node scripts/hash-password.mjs",
+    "build:single": "node scripts/build-single.mjs"
+  }
+}

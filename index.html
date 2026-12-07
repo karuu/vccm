@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-booting>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DentAttain · Ngiti Dental Clinic</title>
+<meta name="description" content="DentAttain: predictive patient no-show analytics and clinic management for Ngiti Dental Clinic, Molino, Cavite.">
+<meta name="theme-color" content="#0A0B0E">
+<meta name="referrer" content="no-referrer">
+<!-- Mirrors the header CSP sent by server.mjs (frame-ancestors can only be set by the header). Inline style
+     attributes are allowed because views set per-element colours and widths; scripts are 'self' only. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="src/ui/theme-boot.js"></script>
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/layout.css">
+<link rel="stylesheet" href="styles/components.css">
+<link rel="stylesheet" href="styles/charts.css">
+<link rel="stylesheet" href="styles/views.css">
+<link rel="stylesheet" href="styles/states.css">
+<link rel="stylesheet" href="styles/responsive.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<div class="boot-splash" aria-hidden="true">
+  <span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5C4.8 3.5 3.5 5.2 3.5 7.6c0 3 1.6 4.4 2.1 7 .4 2.2.8 6.9 2.6 6.9 1.7 0 1.5-5 3.8-5s2.1 5 3.8 5c1.8 0 2.2-4.7 2.6-6.9.5-2.6 2.1-4 2.1-7 0-2.4-1.3-4.1-3.5-4.1-1.9 0-2.9 1.1-5 1.1S8.9 3.5 7 3.5z"/></svg></span>
+  <span>Loading DentAttain…</span>
+  <span class="bar"><i></i></span>
+</div>
+<div id="app" aria-live="polite"></div>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<div class="tip" id="tip" role="tooltip"></div>
+<noscript><p style="padding:24px;color:#E2E8F0">DentAttain needs JavaScript enabled.</p></noscript>
+</body>
+</html>
